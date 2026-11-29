@@ -3,8 +3,6 @@
 Estudante de **Data Science na FIAP** (conclusão em dez/2026), com foco em **Engenharia de Dados**.
 Hoje trabalho na **Telefónica Tech** num time de soluções IoT, onde sou Scrum Master e desenvolvi junto ao time um dashboard em Power BI que monitora treinamentos obrigatórios vencidos.
 
-Gosto de pegar dado espalhado, organizar e transformar em algo que ajude alguém a decidir.
-
 ### 🛠️ Ferramentas com que já trabalhei
 
 | Área | Ferramentas |
